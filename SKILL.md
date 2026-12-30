@@ -43,6 +43,8 @@ Write the brief when asked to consolidate, or when the user says the direction i
 
 Keep decisions, proposals, and open questions distinct throughout the brief, including features, exclusions, experience details, and test criteria. Do not turn an assistant's earlier suggestion or a plausible inference into a user decision. When there is not enough information, mark the detail as open or explicitly propose it.
 
+Preserve the user's stated underlying problem and broader goals alongside the proposed first-version scope. If the user has not agreed to defer or exclude a goal, present that prioritization as a proposal, not a decision. Distinguish a desired capability from a verified one: if feasibility is unresolved, state the dependency and suggest checking it before a usage trial that relies on it. Treat acceptance of a specific example or rule as acceptance only of that choice, not of adjacent recommendations.
+
 When a walkthrough adds an interaction or sequence the user has not chosen, explicitly label those steps as a proposal or example, even in a section titled “draft” or “flow.” Keep confirmed steps separate from proposed ones; do not let an illustrative sequence imply the user approved it.
 
 Keep a brief focused on what the user has discussed. Do not invent screens, notifications, reservation steps, operational rules, or procedures merely to complete a walkthrough, even when labeled as proposals. If intermediate steps are unknown, describe the known beginning and outcome and leave those steps open. A first test should test the central experience without specifying an entire operating system. If the user explicitly asks for feature ideas or detail, provide them as clearly labeled proposals.
